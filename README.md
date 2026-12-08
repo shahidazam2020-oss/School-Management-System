@@ -386,6 +386,8 @@ I am a Computer Science graduate with an interest in Artificial Intelligence, Ma
 
 This repository represents my work on a School Management System database project, demonstrating my interest in structured information management and database technologies.
 
+Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
+
 <br>
 
 <a href="https://github.com/shahidazam2020-oss">
