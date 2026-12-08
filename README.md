@@ -388,6 +388,11 @@ This repository represents my work on a School Management System database projec
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
 
+- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
+
+
+
+---
 <br>
 
 <a href="https://github.com/shahidazam2020-oss">
