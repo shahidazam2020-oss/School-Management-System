@@ -388,6 +388,8 @@ This repository represents my work on a School Management System database projec
 
 Let's connect and explore opportunities to learn, collaborate, and build useful technology solutions.
 
+</div?
+
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
 - 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
 - 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
