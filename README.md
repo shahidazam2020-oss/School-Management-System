@@ -1,49 +1,49 @@
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0072FF&height=250&section=header&text=SCHOOL%20MANAGEMENT%20SYSTEM&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DATABASE%20DESIGN%20%7C%20MICROSOFT%20ACCESS%20%7C%20SCHOOL%20ADMINISTRATION&descAlignY=60&descSize=13](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:0072FF\&height=250\&section=header\&text=SCHOOL%20MANAGEMENT%20SYSTEM\&fontSize=36\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=DATABASE%20DESIGN%20%7C%20MICROSOFT%20ACCESS%20%7C%20SCHOOL%20ADMINISTRATION\&descAlignY=60\&descSize=13)" width="100%">
-\</p>
+</p>
 
-\<h1 align="center">🏫 School Management System\</h1>
+<h1 align="center">🏫 School Management System\</h1>
 
-\<h3 align="center">
+<h3 align="center">
 A Database-Driven Solution for School Administration
-\</h3>
+</h3>
 
-\<p align="center">
+<p align="center">
 Organize • Manage • Maintain • Simplify
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Project-School%20Management%20System-0072FF?style=for-the-badge](https://img.shields.io/badge/Project-School%20Management%20System-0072FF?style=for-the-badge)">
 &#x20; \<img src="[https://img.shields.io/badge/Platform-Microsoft%20Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white](https://img.shields.io/badge/Platform-Microsoft%20Access-A4373A?style=for-the-badge\&logo=microsoftaccess\&logoColor=white)">
 &#x20; \<img src="[https://img.shields.io/badge/Domain-Database%20Management-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Domain-Database%20Management-8A2BE2?style=for-the-badge)">
 &#x20; \<img src="[https://img.shields.io/badge/Type-Desktop%20Database-009688?style=for-the-badge](https://img.shields.io/badge/Type-Desktop%20Database-009688?style=for-the-badge)">
-\</p>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/github/stars/shahidazam2020-oss/School-Management-System?style=social](https://img.shields.io/github/stars/shahidazam2020-oss/School-Management-System?style=social)">
-&#x20; \<img src="[https://img.shields.io/github/forks/shahidazam2020-oss/School-Management-System?style=social](https://img.shields.io/github/forks/shahidazam2020-oss/School-Management-System?style=social)">
-&#x20; \<img src="[https://img.shields.io/github/last-commit/shahidazam2020-oss/School-Management-System?style=flat-square&color=blue](https://img.shields.io/github/last-commit/shahidazam2020-oss/School-Management-System?style=flat-square\&color=blue)">
-&#x20; \<img src="[https://img.shields.io/github/repo-size/shahidazam2020-oss/School-Management-System?style=flat-square&color=success](https://img.shields.io/github/repo-size/shahidazam2020-oss/School-Management-System?style=flat-square\&color=success)">
-&#x20; \<img src="[https://img.shields.io/github/languages/top/shahidazam2020-oss/School-Management-System?style=flat-square&color=yellow](https://img.shields.io/github/languages/top/shahidazam2020-oss/School-Management-System?style=flat-square\&color=yellow)">
-\</p>
+<p align="center">
+&#x20; <img src="[https://img.shields.io/github/stars/shahidazam2020-oss/School-Management-System?style=social](https://img.shields.io/github/stars/shahidazam2020-oss/School-Management-System?style=social)">
+&#x20; <img src="[https://img.shields.io/github/forks/shahidazam2020-oss/School-Management-System?style=social](https://img.shields.io/github/forks/shahidazam2020-oss/School-Management-System?style=social)">
+&#x20; <img src="[https://img.shields.io/github/last-commit/shahidazam2020-oss/School-Management-System?style=flat-square&color=blue](https://img.shields.io/github/last-commit/shahidazam2020-oss/School-Management-System?style=flat-square\&color=blue)">
+&#x20; <img src="[https://img.shields.io/github/repo-size/shahidazam2020-oss/School-Management-System?style=flat-square&color=success](https://img.shields.io/github/repo-size/shahidazam2020-oss/School-Management-System?style=flat-square\&color=success)">
+&#x20; <img src="[https://img.shields.io/github/languages/top/shahidazam2020-oss/School-Management-System?style=flat-square&color=yellow](https://img.shields.io/github/languages/top/shahidazam2020-oss/School-Management-System?style=flat-square\&color=yellow)">
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/shahidazam2020-oss/School-Management-System](https://github.com/shahidazam2020-oss/School-Management-System)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge\&logo=github)">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/shahidazam2020-oss/School-Management-System/archive/refs/heads/master.zip](https://github.com/shahidazam2020-oss/School-Management-System/archive/refs/heads/master.zip)">
-&#x20;   \<img src="[https://img.shields.io/badge/Download-Project-2EA44F?style=for-the-badge&logo=github](https://img.shields.io/badge/Download-Project-2EA44F?style=for-the-badge\&logo=github)">
-&#x20; \</a>
-\</p>
+<p align="center">
+&#x20; <a href="[https://github.com/shahidazam2020-oss/School-Management-System](https://github.com/shahidazam2020-oss/School-Management-System)">
+&#x20;   <img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge\&logo=github)">
+&#x20; </a>
+&#x20; <a href="[https://github.com/shahidazam2020-oss/School-Management-System/archive/refs/heads/master.zip](https://github.com/shahidazam2020-oss/School-Management-System/archive/refs/heads/master.zip)">
+&#x20;   <img src="[https://img.shields.io/badge/Download-Project-2EA44F?style=for-the-badge&logo=github](https://img.shields.io/badge/Download-Project-2EA44F?style=for-the-badge\&logo=github)">
+&#x20; </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="#-overview">Overview\</a> •
-&#x20; \<a href="#-features">Features\</a> •
-&#x20; \<a href="#-architecture">Architecture\</a> •
-&#x20; \<a href="#-database-design">Database Design\</a> •
-&#x20; \<a href="#-installation">Installation\</a> •
-&#x20; \<a href="#-future-improvements">Future Improvements\</a>
-\</p>
+<p align="center">
+&#x20; <a href="#-overview">Overview\</a> •
+&#x20; <a href="#-features">Features\</a> •
+&#x20; <a href="#-architecture">Architecture\</a> •
+&#x20; <a href="#-database-design">Database Design\</a> •
+&#x20; <a href="#-installation">Installation\</a> •
+&#x20; <a href="#-future-improvements">Future Improvements\</a>
+</p>
 
 ---
 
