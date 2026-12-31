@@ -191,7 +191,7 @@ Supports the organization of attendance-related information.
 
 ## 6. 📝 Examination Management
 
-Focuses on examination-related academic information.
+**Focuses on examination-related academic information.**
 
 **Main areas:**
 - Examination records.
