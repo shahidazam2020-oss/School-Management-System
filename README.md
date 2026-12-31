@@ -161,7 +161,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 ## 3. 🏫 Class Management
 
-Focuses on organizing class-related academic information.
+**Focuses on organizing class-related academic information.**
 
 **Main areas:**
 - Class information.
