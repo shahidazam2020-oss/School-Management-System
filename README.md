@@ -181,7 +181,7 @@ Supports the organization of attendance-related information.
 
 ## 5. 💰 Fee Management
 
-Organizes school fee-related information.
+**Organizes school fee-related information.**
 
 **Main areas:**
 - Fee records.
