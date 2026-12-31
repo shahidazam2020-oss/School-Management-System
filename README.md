@@ -118,7 +118,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 # ✨ Features
 
-The project focuses on the following database management areas.
+**The project focuses on the following database management areas.**
 
 | Feature | Description |
 |---|---|
