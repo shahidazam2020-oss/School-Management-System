@@ -79,7 +79,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 **It focuses on database management concepts, including tables, fields, relationships, queries, forms, and reports.**
 
-The project provides a foundation for organizing student information, teacher records, academic details, attendance, fees, and examination-related information, depending on the database components implemented.
+**The project provides a foundation for organizing student information, teacher records, academic details, attendance, fees, and examination-related information, depending on the database components implemented.**
 
 ## 📌 Project Information
 
