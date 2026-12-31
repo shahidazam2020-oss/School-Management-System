@@ -151,7 +151,7 @@ Organizes student-related information within the school database.
 
 ## 2. 👨‍🏫 Teacher and Staff Management
 
-Supports the organization of teacher and staff information.
+**Supports the organization of teacher and staff information.**
 
 **Main areas:**
 - Teacher information.
