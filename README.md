@@ -141,7 +141,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 ## 1. 👨‍🎓 Student Management
 
-Organizes student-related information within the school database.
+**Organizes student-related information within the school database.**
 
 **Main areas:**
 - Student information storage.
