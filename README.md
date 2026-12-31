@@ -321,7 +321,7 @@ flowchart TD
 
 # 🔄 System Workflow
 
-The following diagram illustrates a general workflow for using the database.
+**The following diagram illustrates a general workflow for using the database.**
 
 ```mermaid
 flowchart TD
