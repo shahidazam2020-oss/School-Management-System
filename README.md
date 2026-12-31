@@ -133,7 +133,7 @@ The **School Management System** is a database-driven project developed using Mi
 | 🗄️ Data Storage | Microsoft Access database |
 | ⚙️ Database Management | Structured record organization |
 
-*The availability of individual functions depends on the actual database objects included in the project.*
+**The availability of individual functions depends on the actual database objects included in the project.**
 
 ---
 
