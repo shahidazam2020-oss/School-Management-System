@@ -75,7 +75,7 @@
 
 The **School Management System** is a database-driven project developed using Microsoft Access to organize and manage school administration information.
 
-The project demonstrates how a centralized database can support the storage, organization, retrieval, and management of school-related information.
+**The project demonstrates how a centralized database can support the storage, organization, retrieval, and management of school-related information.**
 
 It focuses on database management concepts, including tables, fields, relationships, queries, forms, and reports.
 
