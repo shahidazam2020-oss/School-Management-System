@@ -97,7 +97,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 ## 🎯 Project Vision
 
-To develop a structured database solution that simplifies school information management through organized data storage and retrieval.
+**To develop a structured database solution that simplifies school information management through organized data storage and retrieval.**
 
 ---
 
