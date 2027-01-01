@@ -524,7 +524,7 @@ School Management System.accdb
 
 ### Step 2 — Explore Tables
 
-Review available tables and their fields.
+**Review available tables and their fields.**
 
 ### Step 3 — Review Relationships
 
