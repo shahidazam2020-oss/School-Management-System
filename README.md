@@ -171,7 +171,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 ## 4. 📅 Attendance Management
 
-Supports the organization of attendance-related information.
+**Supports the organization of attendance-related information.**
 
 **Main areas:**
 - Attendance records.
