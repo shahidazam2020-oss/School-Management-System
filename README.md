@@ -532,7 +532,7 @@ Inspect how related database tables are connected.
 
 ### Step 4 — Explore Queries
 
-Open available queries to understand how information is retrieved.
+**Open available queries to understand how information is retrieved.**
 
 ### Step 5 — Explore Forms
 
