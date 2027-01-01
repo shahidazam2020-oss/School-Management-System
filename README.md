@@ -495,7 +495,7 @@ School Management System.accdb
 
 ## 4. Open the Database
 
-Double-click the `.accdb` file to open it in Microsoft Access.
+**Double-click the `.accdb` file to open it in Microsoft Access.**
 
 ---
 
