@@ -579,7 +579,7 @@ School Management System_Backup.accdb
 
 # 🧪 Testing and Validation
 
-Testing is important to ensure that database operations work as intended.
+**Testing is important to ensure that database operations work as intended.**
 
 ## Recommended Testing Areas
 
