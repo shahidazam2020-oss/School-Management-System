@@ -244,7 +244,7 @@ flowchart TD
     B --> F
     B --> G
     B --> H
-
+8
     C --> I
     D --> I
     E --> I
@@ -277,7 +277,7 @@ flowchart TD
 
 **Database design is an important part of the School Management System.**
 
-The project uses a Microsoft Access database file to organize school-related information.
+**The project uses a Microsoft Access database file to organize school-related information.**
 
 ## Database File
 
