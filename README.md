@@ -213,7 +213,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 # 🏗️ System Architecture
 
-The project uses Microsoft Access as its primary database platform.
+**The project uses Microsoft Access as its primary database platform.**
 
 ## Architecture Diagram
 
