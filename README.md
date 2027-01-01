@@ -540,7 +540,7 @@ Review forms for data entry and information viewing, where implemented.
 
 ### Step 6 — Explore Reports
 
-Inspect available reports for structured information presentation.
+**Inspect available reports for structured information presentation.**
 
 ### Step 7 — Test Database
 
