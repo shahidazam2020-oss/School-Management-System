@@ -550,7 +550,7 @@ Use sample records to test available database operations.
 
 # 🔐 Security and Data Management
 
-Maintaining database integrity is important for school information systems.
+**Maintaining database integrity is important for school information systems.**
 
 ## Recommended Practices
 
