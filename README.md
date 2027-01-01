@@ -201,7 +201,7 @@ The **School Management System** is a database-driven project developed using Mi
 
 ## 7. 📊 Reports and Information Retrieval
 
-Supports organized access to stored information.
+**Supports organized access to stored information.**
 
 **Main areas:**
 - Database queries.
