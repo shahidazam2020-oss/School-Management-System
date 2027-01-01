@@ -671,7 +671,7 @@ flowchart TD
 
 # 📚 Learning Outcomes
 
-This project demonstrates practical experience with database management and information organization.
+**This project demonstrates practical experience with database management and information organization.**
 
 ## 🗄️ Database Management
 
