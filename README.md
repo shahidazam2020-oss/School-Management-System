@@ -609,7 +609,7 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G
 ```
 
-*These are recommended testing activities, not a claim that formal software testing has already been completed.*
+**These are recommended testing activities, not a claim that formal software testing has already been completed.**
 
 ---
 
