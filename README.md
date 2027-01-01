@@ -528,7 +528,7 @@ School Management System.accdb
 
 ### Step 3 — Review Relationships
 
-Inspect how related database tables are connected.
+**Inspect how related database tables are connected.**
 
 ### Step 4 — Explore Queries
 
