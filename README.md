@@ -544,7 +544,7 @@ School Management System.accdb
 
 ### Step 7 — Test Database
 
-Use sample records to test available database operations.
+**Use sample records to test available database operations.**
 
 ---
 
