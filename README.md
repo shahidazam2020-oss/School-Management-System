@@ -462,7 +462,7 @@ School-Management-System/
 └── LICENSE
 ```
 
-*The additional folders are suggestions and are not claimed to exist in the current repository.*
+**The additional folders are suggestions and are not claimed to exist in the current repository.**
 
 ---
 
