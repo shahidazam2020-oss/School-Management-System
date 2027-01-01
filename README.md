@@ -422,7 +422,7 @@ flowchart LR
 
 # 📁 Repository Structure
 
-The repository contains the Microsoft Access database and its documentation.
+**The repository contains the Microsoft Access database and its documentation.**
 
 ```text
 School-Management-System/
