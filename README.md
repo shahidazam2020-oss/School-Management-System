@@ -275,7 +275,7 @@ flowchart TD
 
 # 🗄️ Database Design
 
-Database design is an important part of the School Management System.
+**Database design is an important part of the School Management System.**
 
 The project uses a Microsoft Access database file to organize school-related information.
 
