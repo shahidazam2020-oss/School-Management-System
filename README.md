@@ -501,7 +501,7 @@ School Management System.accdb
 
 # 🚀 Getting Started
 
-After opening the database:
+**After opening the database:**
 
 1. Launch Microsoft Access.
 2. Open `School Management System.accdb`.
