@@ -315,7 +315,7 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G --> H --> I
 ```
 
-*This is a conceptual development workflow, not a verified entity-relationship diagram of the actual database.*
+**This is a conceptual development workflow, not a verified entity-relationship diagram of the actual database.**
 
 ---
 
