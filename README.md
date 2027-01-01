@@ -353,7 +353,7 @@ flowchart TD
 
 # 📊 Data Management and Reporting
 
-The project demonstrates how a centralized database can support organized school information management.
+**The project demonstrates how a centralized database can support organized school information management.**
 
 ## Information Categories
 
