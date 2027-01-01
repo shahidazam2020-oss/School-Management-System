@@ -573,7 +573,7 @@ School Management System.accdb
 School Management System_Backup.accdb
 ```
 
-Avoid uploading confidential student or staff information to a public repository.
+**Avoid uploading confidential student or staff information to a public repository.**
 
 ---
 
