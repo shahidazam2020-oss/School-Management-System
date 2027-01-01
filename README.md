@@ -536,7 +536,7 @@ School Management System.accdb
 
 ### Step 5 — Explore Forms
 
-Review forms for data entry and information viewing, where implemented.
+**Review forms for data entry and information viewing, where implemented.**
 
 ### Step 6 — Explore Reports
 
