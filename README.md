@@ -630,7 +630,7 @@ flowchart TD
 
 # 🚀 Future Improvements
 
-The following enhancements could extend the capabilities of this project.
+**The following enhancements could extend the capabilities of this project.**
 
 ## Proposed Development Roadmap
 
