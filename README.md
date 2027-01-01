@@ -520,7 +520,7 @@ After opening the database:
 
 ### Step 1 — Open Database
 
-Load the `.accdb` file in Microsoft Access.
+**Load the `.accdb` file in Microsoft Access.**
 
 ### Step 2 — Explore Tables
 
