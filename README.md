@@ -831,7 +831,7 @@ This project represents my practical work in school information management and M
 
 # ⭐ Support This Project
 
-If you find this project useful:
+**If you find this project useful:**
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
