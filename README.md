@@ -716,7 +716,7 @@ flowchart TD
 
 # 🤝 Contributions
 
-Contributions, suggestions, and improvements are welcome.
+**Contributions, suggestions, and improvements are welcome.**
 
 ## How to Contribute
 
