@@ -765,7 +765,7 @@ git push origin feature/database-improvement
 
 # ⚠️ Important Disclaimer
 
-This project is intended for educational and database development purposes.
+**This project is intended for educational and database development purposes.**
 
 Before using it with real school information, ensure that appropriate data protection, access controls, backups, and validation procedures are in place.
 
