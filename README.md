@@ -755,7 +755,7 @@ git push origin feature/database-improvement
 
 # 📜 License
 
-No formal open-source license is currently specified in this repository.
+**No formal open-source license is currently specified in this repository.**
 
 If you intend to distribute this project for public reuse, consider adding an appropriate license.
 
