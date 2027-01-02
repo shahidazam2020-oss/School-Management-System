@@ -767,7 +767,7 @@ git push origin feature/database-improvement
 
 **This project is intended for educational and database development purposes.**
 
-Before using it with real school information, ensure that appropriate data protection, access controls, backups, and validation procedures are in place.
+**Before using it with real school information, ensure that appropriate data protection, access controls, backups, and validation procedures are in place.**
 
 Do not upload confidential student, teacher, or institutional information to a public repository.
 
