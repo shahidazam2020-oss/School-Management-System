@@ -769,7 +769,7 @@ git push origin feature/database-improvement
 
 **Before using it with real school information, ensure that appropriate data protection, access controls, backups, and validation procedures are in place.**
 
-Do not upload confidential student, teacher, or institutional information to a public repository.
+**Do not upload confidential student, teacher, or institutional information to a public repository.**
 
 ---
 
