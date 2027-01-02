@@ -566,7 +566,7 @@ School Management System.accdb
 
 ## Backup Recommendation
 
-Before modifying the database, create a backup copy.
+**Before modifying the database, create a backup copy.**
 
 ```text
 School Management System.accdb
